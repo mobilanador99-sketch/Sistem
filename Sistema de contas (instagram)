@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Alerta de Segurança</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #ff2e2e;
+      font-family: "Courier New", monospace;
+      text-align: center;
+      padding: 5%;
+      overflow: auto;
+    }
+
+    .box {
+      border: 2px solid #ff2e2e;
+      padding: 30px;
+      display: inline-block;
+      box-shadow: 0 0 25px red;
+      max-width: 800px;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px red; }
+      to { box-shadow: 0 0 30px red; }
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #ccc;
+      margin: 10px 0;
+    }
+
+    .warning {
+      color: #ff2e2e;
+      font-weight: bold;
+    }
+
+    .blink {
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1 class="blink">⚠️ ACESSO NÃO AUTORIZADO DETECTADO</h1>
+
+    <p class="warning">
+      Este ambiente é monitorado e protegido. Você entrou em uma área restrita sem permissão.
+    </p>
+
+    <p>
+      Suas ações nesta sessão foram registradas e analisadas pelo sistema de segurança.
+    </p>
+
+    <p>
+      Qualquer tentativa de alteração, exclusão ou uso indevido desta conta será detectada.
+    </p>
+
+    <p class="warning">
+      Interrompa imediatamente o acesso e encerre a sessão.
+    </p>
+
+    <p>
+      O proprietário já iniciou o processo de recuperação e proteção da conta.
+    </p>
+
+    <p>
+      Permanecer aqui não trará nenhum benefício para você.
+    </p>
+
+    <p class="warning">
+      Esta é sua única notificação.
+    </p>
+     
+    <p>Eu sei a data a hora o seu celular 
+      tudo que voce esta fazendo digitalmente
+      esse e seu disposivo e?</p> 
+    <p>(motorola moto g(8)play).</p>
+      <p>name: adriel</p>
+      <p>idade: 14</p>
+      <p>ip:192.168.1.100</p>
+      <p>localização:jaboatão dos guararapes(PE)</p>
+      <p>essas são suas informações ne safado
+      voce logou numa conta muito bem restrita 
+      do instagram agarre as consequencias...
+      
+    </p>
+    <p class="blink">
+      SAIA AGORA.
+    </p>
+  </div>
+</body>
+</html>
